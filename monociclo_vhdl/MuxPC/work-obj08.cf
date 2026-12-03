@@ -1,0 +1,7 @@
+v 4
+file . "MuxPC.vhd" "554f47cb9203c4ad837e1b643ced7d1f8c7ae65a" "20261203041633.823":
+  entity muxpc at 2( 66) + 0 on 15;
+  architecture rtl of muxpc at 14( 432) + 0 on 16;
+file . "MuxPC_tb.vhd" "54d6f0e2580f015c1a61d68ae1fb27dcc68ca87d" "20261203041633.824":
+  entity muxpc_tb at 1( 0) + 0 on 17;
+  architecture sim of muxpc_tb at 7( 85) + 0 on 18;

@@ -1,0 +1,16 @@
+CAPTURAS GTKWave PENDIENTES DE GENERAR POR EL EQUIPO
+
+Las capturas deben salir de GTKWave con monociclo_tb.vcd generado a partir de los fuentes actuales. En cada PNG anotar PC, palabra hexadecimal, mnemónico, opcode [6:0] y efecto/señales relevantes.
+
+Mínimo sugerido (se recomiendan 7):
+1) ADDI x1,x0,5 | PC 0x00 | 0x00500093 | opcode 0010011 | RUWr=1, RUDataSrc=00, ALUOp=0000, ALUBSrc=1, x1=5.
+2) ADD x2,x2,x1 | PC 0x08 | 0x00110133 | opcode 0110011 | RUWr=1, ALUOp=0000, ALUASrc=0, ALUBSrc=0.
+3) BNE x1,x0,-8 | PC 0x10 | 0xFE009CE3 | opcode 1100011 | BrOp=1001, br_taken=1 cuando x1!=0, destino 0x08.
+4) SW x2,0(x0) | PC 0x14 | 0x00202023 | opcode 0100011 | DMWr=1, DMCtrl=010, direccion 0.
+5) LW x3,0(x0) | PC 0x18 | 0x00002183 | opcode 0000011 | RUWr=1, RUDataSrc=01, DMCtrl=010, dato 0x0000000F.
+6) LUI x4,0x12345 | PC 0x1C | 0x12345237 | opcode 0110111 | ALUOp=1010, resultado 0x12345000.
+7) JAL x13,8 | PC 0x48 | 0x008006EF | opcode 1101111 | BrOp=0001, RUDataSrc=10, x13=0x4C.
+
+Senales para agregar: clk, rst, dbg_pc, dbg_instr, dut.imm, dut.rs1_data, dut.rs2_data, dut.ru_wr, dut.ru_data_src, dut.alu_op, dut.alu_a_src, dut.alu_b_src, dut.br_op, dut.br_taken, dut.dm_wr, dut.dm_ctrl, dut.alu_res, dut.dm_rdata y dut.wb_data.
+
+No se incluyen PNG falsos ni capturas simuladas: estas deben generarse y anotarse en GTKWave despues de correr GHDL.

@@ -1,0 +1,297 @@
+$date
+  Thu Dec  3 12:01:04 2026
+$end
+$version
+  GHDL v0
+$end
+$timescale
+  1 fs
+$end
+$scope module standard $end
+$upscope $end
+$scope module textio $end
+$upscope $end
+$scope module std_logic_1164 $end
+$upscope $end
+$scope module env $end
+$upscope $end
+$scope module numeric_std $end
+$upscope $end
+$scope module monociclo_instr_tb $end
+$var reg 1 ! clk $end
+$var reg 1 " rst $end
+$var reg 32 # dbg_pc[31:0] $end
+$var reg 32 $ dbg_instr[31:0] $end
+$var reg 32 % dbg_reg_val[31:0] $end
+$var reg 5 & dbg_reg_sel[4:0] $end
+$var reg 1 ' done $end
+$scope module dut $end
+$var reg 1 ( clk $end
+$var reg 1 ) rst $end
+$var reg 32 * dbg_pc[31:0] $end
+$var reg 32 + dbg_instr[31:0] $end
+$var reg 5 , dbg_reg_sel[4:0] $end
+$var reg 32 - dbg_reg_val[31:0] $end
+$var reg 32 . pc_cur[31:0] $end
+$var reg 32 / pc_plus4[31:0] $end
+$var reg 32 0 pc_next[31:0] $end
+$var reg 32 1 instr[31:0] $end
+$var reg 32 2 imm[31:0] $end
+$var reg 32 3 rs1_data[31:0] $end
+$var reg 32 4 rs2_data[31:0] $end
+$var reg 1 5 ru_wr $end
+$var reg 1 6 alu_a_src $end
+$var reg 1 7 alu_b_src $end
+$var reg 1 8 dm_wr $end
+$var reg 1 9 br_taken $end
+$var reg 2 : ru_data_src[1:0] $end
+$var reg 4 ; alu_op[3:0] $end
+$var reg 4 < br_op[3:0] $end
+$var reg 3 = dm_ctrl[2:0] $end
+$var reg 1 > ru_we $end
+$var reg 1 ? dm_we $end
+$var reg 32 @ alu_in_a[31:0] $end
+$var reg 32 A alu_in_b[31:0] $end
+$var reg 32 B alu_res[31:0] $end
+$var reg 32 C dm_rdata[31:0] $end
+$var reg 32 D wb_data[31:0] $end
+$scope module u_pc $end
+$var reg 1 E clk $end
+$var reg 1 F rst $end
+$var reg 32 G pc_next[31:0] $end
+$var reg 32 H pc_out[31:0] $end
+$var reg 32 I pc_reg[31:0] $end
+$upscope $end
+$scope module u_muxpc $end
+$var reg 1 J sel $end
+$var reg 32 K pc_plus4[31:0] $end
+$var reg 32 L target[31:0] $end
+$var reg 32 M pc_next[31:0] $end
+$upscope $end
+$scope module u_im $end
+$var reg 32 N addr[31:0] $end
+$var reg 32 O instr[31:0] $end
+$var integer 32 P idx $end
+$upscope $end
+$scope module u_cu $end
+$var reg 7 Q opcode[6:0] $end
+$var reg 3 R funct3[2:0] $end
+$var reg 7 S funct7[6:0] $end
+$var reg 1 T ru_wr $end
+$var reg 2 U ru_data_src[1:0] $end
+$var reg 4 V alu_op[3:0] $end
+$var reg 1 W alu_a_src $end
+$var reg 1 X alu_b_src $end
+$var reg 4 Y br_op[3:0] $end
+$var reg 1 Z dm_wr $end
+$var reg 3 [ dm_ctrl[2:0] $end
+$upscope $end
+$scope module u_ru $end
+$var reg 1 \ clk $end
+$var reg 1 ] we $end
+$var reg 5 ^ rs1[4:0] $end
+$var reg 5 _ rs2[4:0] $end
+$var reg 5 ` rd[4:0] $end
+$var reg 32 a wdata[31:0] $end
+$var reg 32 b rd1[31:0] $end
+$var reg 32 c rd2[31:0] $end
+$var reg 5 d dbg_sel[4:0] $end
+$var reg 32 e dbg_val[31:0] $end
+$comment regs is not handled $end
+$upscope $end
+$scope module u_iu $end
+$var reg 32 f instr[31:0] $end
+$var reg 32 g imm[31:0] $end
+$var reg 32 h sgn[31:0] $end
+$upscope $end
+$scope module u_alu $end
+$var reg 32 i a[31:0] $end
+$var reg 32 j b[31:0] $end
+$var reg 4 k op[3:0] $end
+$var reg 32 l result[31:0] $end
+$upscope $end
+$scope module u_bu $end
+$var reg 32 m rs1_data[31:0] $end
+$var reg 32 n rs2_data[31:0] $end
+$var reg 4 o br_op[3:0] $end
+$var reg 1 p taken $end
+$upscope $end
+$scope module u_dm $end
+$var reg 1 q clk $end
+$var reg 1 r we $end
+$var reg 3 s ctrl[2:0] $end
+$var reg 32 t addr[31:0] $end
+$var reg 32 u wdata[31:0] $end
+$var reg 32 v rdata[31:0] $end
+$comment mem is not handled $end
+$var integer 32 w i0 $end
+$var integer 32 x i1 $end
+$var integer 32 y i2 $end
+$var integer 32 z i3 $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+0!
+1"
+b00000000000000000000000000000000 #
+b00000000010100000000000010010011 $
+b00000000000000000000000000000000 %
+b00001 &
+0'
+0(
+1)
+b00000000000000000000000000000000 *
+b00000000010100000000000010010011 +
+b00001 ,
+b00000000000000000000000000000000 -
+b00000000000000000000000000000000 .
+b00000000000000000000000000000100 /
+b00000000000000000000000000000100 0
+b00000000010100000000000010010011 1
+b00000000000000000000000000000101 2
+b00000000000000000000000000000000 3
+b00000000000000000000000000000000 4
+15
+06
+17
+08
+09
+b00 :
+b0000 ;
+b0000 <
+b000 =
+0>
+0?
+b00000000000000000000000000000000 @
+b00000000000000000000000000000101 A
+b00000000000000000000000000000101 B
+b00000000000000000000000000000000 C
+b00000000000000000000000000000101 D
+0E
+1F
+b00000000000000000000000000000100 G
+b00000000000000000000000000000000 H
+b00000000000000000000000000000000 I
+0J
+b00000000000000000000000000000100 K
+b00000000000000000000000000000101 L
+b00000000000000000000000000000100 M
+b00000000000000000000000000000000 N
+b00000000010100000000000010010011 O
+b0 P
+b0010011 Q
+b000 R
+b0000000 S
+1T
+b00 U
+b0000 V
+0W
+1X
+b0000 Y
+0Z
+b000 [
+0\
+0]
+b00000 ^
+b00101 _
+b00001 `
+b00000000000000000000000000000101 a
+b00000000000000000000000000000000 b
+b00000000000000000000000000000000 c
+b00001 d
+b00000000000000000000000000000000 e
+b00000000010100000000000010010011 f
+b00000000000000000000000000000101 g
+b00000000000000000000000000000000 h
+b00000000000000000000000000000000 i
+b00000000000000000000000000000101 j
+b0000 k
+b00000000000000000000000000000101 l
+b00000000000000000000000000000000 m
+b00000000000000000000000000000000 n
+b0000 o
+0p
+0q
+0r
+b000 s
+b00000000000000000000000000000101 t
+b00000000000000000000000000000000 u
+b00000000000000000000000000000000 v
+b101 w
+b110 x
+b111 y
+b1000 z
+#5000000
+1!
+1(
+1E
+1\
+1q
+#10000000
+0!
+0(
+0E
+0\
+0q
+#15000000
+1!
+1(
+1E
+1\
+1q
+#20000000
+0!
+0"
+0(
+0)
+1>
+0E
+0F
+0\
+1]
+0q
+#25000000
+1!
+b00000000000000000000000000000100 #
+b00000000000000000000000100010011 $
+b00000000000000000000000000000101 %
+1(
+b00000000000000000000000000000100 *
+b00000000000000000000000100010011 +
+b00000000000000000000000000000101 -
+b00000000000000000000000000000100 .
+b00000000000000000000000000001000 /
+b00000000000000000000000000001000 0
+b00000000000000000000000100010011 1
+b00000000000000000000000000000000 2
+b00000000000000000000000000000000 A
+b00000000000000000000000000000000 B
+b00000000000000000000000000000000 D
+1E
+b00000000000000000000000000001000 G
+b00000000000000000000000000000100 H
+b00000000000000000000000000000100 I
+b00000000000000000000000000001000 K
+b00000000000000000000000000000000 L
+b00000000000000000000000000001000 M
+b00000000000000000000000000000100 N
+b00000000000000000000000100010011 O
+b100 P
+1\
+b00000 _
+b00010 `
+b00000000000000000000000000000000 a
+b00000000000000000000000000000101 e
+b00000000000000000000000100010011 f
+b00000000000000000000000000000000 g
+b00000000000000000000000000000000 j
+b00000000000000000000000000000000 l
+1q
+b00000000000000000000000000000000 t
+b0 w
+b1 x
+b10 y
+b11 z
+#26000000

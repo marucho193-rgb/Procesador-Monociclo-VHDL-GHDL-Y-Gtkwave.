@@ -1,0 +1,7 @@
+v 4
+file . "ALU.vhd" "cb7a87d91a22b29ffbb5fa1964759ebb85ebe0c7" "20261203041634.274":
+  entity alu at 6( 298) + 0 on 15;
+  architecture rtl of alu at 19( 612) + 0 on 16;
+file . "ALU_tb.vhd" "86ba9446e9c8e25840109a91e79cde646e121727" "20261203041634.274":
+  entity alu_tb at 1( 0) + 0 on 17;
+  architecture sim of alu_tb at 6( 81) + 0 on 18;

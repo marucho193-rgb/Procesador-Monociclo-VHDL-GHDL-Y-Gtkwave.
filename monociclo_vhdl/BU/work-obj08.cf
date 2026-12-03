@@ -1,0 +1,7 @@
+v 4
+file . "BU.vhd" "c8366b4a0cb2fb99b68b4802048ef44ab3af81e4" "20261203041634.390":
+  entity bu at 3( 164) + 0 on 15;
+  architecture rtl of bu at 16( 502) + 0 on 16;
+file . "BU_tb.vhd" "fc6f804b517beca9239ceac88dcf239d649ed4f5" "20261203041634.391":
+  entity bu_tb at 1( 0) + 0 on 17;
+  architecture sim of bu_tb at 7( 79) + 0 on 18;

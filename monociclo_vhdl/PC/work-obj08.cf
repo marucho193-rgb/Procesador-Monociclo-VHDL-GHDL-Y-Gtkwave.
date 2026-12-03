@@ -1,0 +1,7 @@
+v 4
+file . "PC.vhd" "90529b80e915846e9d611e3e2ec8ee4334b32415" "20261203041633.733":
+  entity pc at 2( 69) + 0 on 15;
+  architecture rtl of pc at 14( 414) + 0 on 16;
+file . "PC_tb.vhd" "5fb2c8a8770c426b4dc5e5525f0f520a14f8e08e" "20261203041633.734":
+  entity pc_tb at 1( 0) + 0 on 17;
+  architecture sim of pc_tb at 7( 79) + 0 on 18;
