@@ -2,7 +2,7 @@
 
 Proyecto final de **Arquitectura de Computadores** — Universidad Tecnológica de Pereira, período 2026-I.
 
-**Integrantes:** Dayro Robledo Quintero y Juan Diego Marulanda Ballesteros.  
+**Integrantes:** Dayro Robledo Quintero, Juan Diego Marulanda Ballesteros y Juan Diego Agudelo Durán
 
 Este repositorio contiene el diseño de un procesador monociclo RV32I, sus nueve módulos, testbenches individuales, el testbench integral, el programa de prueba, las herramientas de ensamblado y la documentación del proyecto.
 
